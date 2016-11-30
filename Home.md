@@ -19,6 +19,10 @@ In my mind game is divided in several modules
   + File using (saves, loading tons of text, and premade characters, pictures, etc)
   + Actions (Every foocking whatever) it will use and be used by interface menus, locations, characters and maybe smth else
 
+#CrossPlatforming
+I'm looking at crossplatforming, last time i checked it worked in Linux too, however there was a problem with makefile searching for mingw libs.  Right now i hope i workaround this by ifeq'ing makefile.   
+However i wasn't able to check this version of makefile in linux enviroment, so who knows?  
+
 # SDL  
 I'm gonna leave file using and I\O to SDL, however i think about curses realisation too...
 
